@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step 7: Call Supplier - Procurement Tool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="main-container">
+
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h2 style="color: var(--accent); border-bottom: 2px solid var(--accent); padding-bottom: 10px;">PROCUREMENT TOOL</h2>
+            <p style="color: var(--text-secondary); font-size: 0.9rem;">Navigate Your Workflow</p>
+        </div>
+
+        <nav class="sidebar-nav" style="margin-top: 30px;">
+            <a href="index.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">🏠 HOME</a>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <div class="nav-dropdown">
+                    <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">📋 NEW RFQ WIZARD</div>
+                    <div class="nav-submenu" style="margin-left: 15px;">
+                        <a href="rfq-1-pick-project.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">1. Pick Project</a>
+                        <a href="rfq-2-download-files.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">2. Download Files</a>
+                        <a href="rfq-3-generate-html.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">3. Generate HTML Report</a>
+                        <a href="rfq-4-create-email.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">4. Create Email</a>
+                        <a href="rfq-5-email-supplier.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">5. Email Supplier</a>
+                        <a href="rfq-6-supplier-form-chat.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">6. Supplier Form & Chat</a>
+                        <a href="rfq-7-call-supplier.html" style="display: block; padding: 8px; background: var(--accent); color: var(--primary-bg); border-left: 2px solid var(--accent); margin-bottom: 3px; font-weight: bold;">7. Call Supplier</a>
+                        <a href="rfq-8-getting-quote.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">8. Getting Quote</a>
+                        <a href="rfq-9-kimi-screenshot.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">9. Kimi Match & Screenshot</a>
+                        <a href="rfq-10-submit.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">10. Submit RFQ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <div class="nav-dropdown">
+                    <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">🛠️ TOOLS</div>
+                    <div class="nav-submenu" style="margin-left: 15px;">
+                        <a href="tool-screenshot.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📸 Screenshot Tool</a>
+                        <a href="tool-html-to-pdf.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📄 HTML to PDF</a>
+                        <a href="tool-templates.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📧 Email Templates</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <div class="nav-dropdown">
+                    <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">📝 PROMPTS</div>
+                    <div class="nav-submenu" style="margin-left: 15px;">
+                        <a href="prompt-html-report.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">HTML Report Generation</a>
+                        <a href="prompt-email-templates.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Email Templates</a>
+                        <a href="prompt-supplier-search.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Supplier Search</a>
+                        <a href="prompt-getting-quote.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Getting Quote</a>
+                        <a href="prompt-kimi-analysis.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Kimi Analysis</a>
+                        <a href="prompt-communication.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Communication</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <a href="guides.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">📚 GUIDES</a>
+            </div>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <a href="feedback.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">💬 FEEDBACK</a>
+            </div>
+        </nav>
+    </aside>
+
+    <main class="content-area">
+
+        <header class="page-header">
+            <h1>📞 Step 7: Call Supplier</h1>
+            <p class="page-subtitle">New RFQ Wizard • Step 7 of 10</p>
+        </header>
+
+        <section class="description-section">
+            <h2>📝 DESCRIPTION</h2>
+            <p>This is the most important part! Phone calls are the most effective way to get quick responses and connect directly with sales representatives. The goal is simple: get the sales person's email and send them all details right over the call.</p>
+            
+            <div class="note-box" style="border: 2px solid var(--accent); background: rgba(255, 215, 0, 0.1); text-align: center; margin-top: 20px;">
+                <h3 style="color: var(--accent); margin: 0;">🌟 THE GOLDEN RULE: No Hesitation!</h3>
+            </div>
+        </section>
+
+        <section class="guides-section">
+            <h2>📚 RELATED GUIDES</h2>
+            <div class="guide-links">
+                <a href="#" class="guide-link"><span>📖 Complete Call Guide (READ THIS!) →</span></a>
+                <a href="#" class="guide-link"><span>📝 Call Scripts & Templates →</span></a>
+                <a href="#" class="guide-link"><span>❓ Common Questions & How to Answer →</span></a>
+                <a href="#" class="guide-link"><span>💬 Contact Me for Help (It's Free!) →</span></a>
+            </div>
+        </section>
+
+        <section class="description-section">
+            <h2>✅ BEFORE YOU CALL - PREPARATION</h2>
+            <div class="step-item">
+                <div class="step-content">
+                    <h3>📧 Have Your Email Ready</h3>
+                    <p>Keep the email you prepared in Step 4 open. It contains everything you'll need to reference:</p>
+                    <ul>
+                        <li>Item name</li>
+                        <li>Brand name</li>
+                        <li>Part number</li>
+                        <li>Quantity</li>
+                        <li>Delivery address</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="steps-section">
+            <h2>📋 KNOW YOUR ANSWERS - THEY WILL ASK!</h2>
+            
+            <div class="example-box">
+                <p><strong>What's your name?</strong></p>
+                <p class="correct">[Your Real or Pseudo Name]</p>
+            </div>
+
+            <div class="example-box">
+                <p><strong>Where are you from?</strong></p>
+                <p class="correct">State from delivery address (pronounce city/state correctly!)</p>
+            </div>
+
+            <div class="example-box">
+                <p><strong>What's your number?</strong></p>
+                <p class="correct" id="phone-num">877-535-4216</p>
+                <button class="copy-btn" onclick="copyText('phone-num', this)">Copy Number</button>
+            </div>
+
+            <div class="example-box">
+                <p><strong>What's your company name?</strong></p>
+                <p class="correct">Sentinel Supply Chain</p>
+            </div>
+
+            <div class="example-box">
+                <p><strong>What item do you need?</strong></p>
+                <p class="correct">Name, brand name, and part number</p>
+            </div>
+        </section>
+
+        <section class="success-box" style="text-align: center; border-width: 3px;">
+            <h2 style="margin-top: 0;">🎯 YOUR GOAL DURING THE CALL</h2>
+            <p style="font-size: 1.2rem; font-weight: bold;">Ask for the sales person's email and send them all details RIGHT OVER THE CALL</p>
+        </section>
+
+        <section class="steps-section">
+            <h2>✅ HOW TO MAKE THE CALL</h2>
+            <div class="steps-list">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Find the Phone Number</h3>
+                        <p>Look in the supplier's website Contact section or on the top of the main page.</p>
+                        <p><em>⭐ Pro Tip: If you see a number specifically for "Sales" - use that one!</em></p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Call Using Our Portal</h3>
+                        <p>Use our portal's calling feature to make the call.</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Follow the Call Flow</h3>
+                        <p>See the scenarios below based on who answers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="steps-section">
+            <h2>📱 CALL SCENARIOS - WHAT TO EXPECT</h2>
+
+            <div class="note-box" style="margin-bottom: 20px;">
+                <h3>🤖 Scenario 1: Automated Bot</h3>
+                <p><strong>What happens:</strong> You hear automated voice with menu options</p>
+                <p><strong>What to do:</strong> Listen for the sales option and dial the number for it</p>
+                <p><strong>Next:</strong> Sales representative will answer and ask you questions from the list above</p>
+                <p>💡 <strong>Tip for Newbies:</strong> After warm greetings, ask them for their email right away so you can send all the required information.</p>
+            </div>
+
+            <div class="note-box" style="margin-bottom: 20px;">
+                <h3>📞 Scenario 2: Direct Sales Number</h3>
+                <p><strong>What happens:</strong> Sales person answers directly</p>
+                <p><strong>What to do:</strong> Same as bot scenario, but you skip the menu</p>
+                <p><strong>Next:</strong> They'll ask you questions and you answer from your prepared list</p>
+            </div>
+
+            <div class="note-box" style="margin-bottom: 20px;">
+                <h3>👤 Scenario 3: Receptionist</h3>
+                <p><strong>What happens:</strong> A receptionist greets you</p>
+                <p><strong>What to say:</strong> "Hi, I'm [Your Name], I want to purchase [Item Name]"</p>
+                <p><strong>What they do:</strong> Transfer you to sales (may ask 1-2 questions first)</p>
+                <p><strong>Next:</strong> Sales picks up and asks remaining questions</p>
+            </div>
+        </section>
+
+        <section class="tips-section">
+            <h2>💡 TIPS</h2>
+            <div class="tips-list">
+                <div class="tip-item">
+                    <span class="tip-icon">🔥</span>
+                    <p><strong>NO HESITATION!</strong> Confidence is key. They're there to help you - remember that!</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">📧</span>
+                    <p>Get their email FIRST, then send details over the call - this saves time and ensures accuracy</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">📝</span>
+                    <p>Keep your email open during the call - it has all the info you need to reference</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">🗣️</span>
+                    <p>Practice pronouncing the city and state from the delivery address correctly before calling</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">📖</span>
+                    <p>Confused? This is complex! Read the complete call guide - it teaches you a lot!</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">💬</span>
+                    <p>Need help? Contact me - I don't charge! (I want you to succeed)</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">😊</span>
+                    <p>If you're new: Keep it simple, be polite, ask for email, send info, thank them</p>
+                </div>
+            </div>
+        </section>
+
+        <nav class="page-navigation">
+            <button class="nav-btn" onclick="window.location.href='rfq-6-supplier-form-chat.html'">← Previous: Supplier Form & Chat</button>
+            <button class="nav-btn" onclick="window.location.href='rfq-8-getting-quote.html'">Next: Getting Quote →</button>
+        </nav>
+
+    </main>
+
+</div>
+
+<script>
+    function copyText(elementId, btn) {
+        const text = document.getElementById(elementId).textContent.trim();
+        navigator.clipboard.writeText(text).then(() => {
+            const original = btn.textContent;
+            btn.textContent = '✓ Copied!';
+            setTimeout(() => { btn.textContent = original; }, 2000);
+        });
+    }
+</script>
+
+</body>
+</html>

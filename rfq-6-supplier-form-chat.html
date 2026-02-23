@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step 6: Supplier Form & Chat - Procurement Tool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="main-container">
+
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h2 style="color: var(--accent); border-bottom: 2px solid var(--accent); padding-bottom: 10px;">PROCUREMENT TOOL</h2>
+            <p style="color: var(--text-secondary); font-size: 0.9rem;">Navigate Your Workflow</p>
+        </div>
+
+        <nav class="sidebar-nav" style="margin-top: 30px;">
+            <a href="index.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">🏠 HOME</a>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <div class="nav-dropdown">
+                    <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">📋 NEW RFQ WIZARD</div>
+                    <div class="nav-submenu" style="margin-left: 15px;">
+                        <a href="rfq-1-pick-project.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">1. Pick Project</a>
+                        <a href="rfq-2-download-files.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">2. Download Files</a>
+                        <a href="rfq-3-generate-html.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">3. Generate HTML Report</a>
+                        <a href="rfq-4-create-email.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">4. Create Email</a>
+                        <a href="rfq-5-email-supplier.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">5. Email Supplier</a>
+                        <a href="rfq-6-supplier-form-chat.html" style="display: block; padding: 8px; background: var(--accent); color: var(--primary-bg); border-left: 2px solid var(--accent); margin-bottom: 3px; font-weight: bold;">6. Supplier Form & Chat</a>
+                        <a href="rfq-7-call-supplier.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">7. Call Supplier</a>
+                        <a href="rfq-8-getting-quote.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">8. Getting Quote</a>
+                        <a href="rfq-9-kimi-screenshot.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">9. Kimi Match & Screenshot</a>
+                        <a href="rfq-10-submit.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">10. Submit RFQ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <div class="nav-dropdown">
+                    <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">🛠️ TOOLS</div>
+                    <div class="nav-submenu" style="margin-left: 15px;">
+                        <a href="tool-screenshot.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📸 Screenshot Tool</a>
+                        <a href="tool-html-to-pdf.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📄 HTML to PDF</a>
+                        <a href="tool-templates.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📧 Email Templates</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <div class="nav-dropdown">
+                    <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">📝 PROMPTS</div>
+                    <div class="nav-submenu" style="margin-left: 15px;">
+                        <a href="prompt-html-report.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">HTML Report Generation</a>
+                        <a href="prompt-email-templates.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Email Templates</a>
+                        <a href="prompt-supplier-search.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Supplier Search</a>
+                        <a href="prompt-getting-quote.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Getting Quote</a>
+                        <a href="prompt-kimi-analysis.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Kimi Analysis</a>
+                        <a href="prompt-communication.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Communication</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <a href="guides.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">📚 GUIDES</a>
+            </div>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <a href="feedback.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">💬 FEEDBACK</a>
+            </div>
+        </nav>
+    </aside>
+
+    <main class="content-area">
+
+        <header class="page-header">
+            <h1>💬 Step 6: Supplier Form & Chat</h1>
+            <p class="page-subtitle">New RFQ Wizard • Step 6 of 10</p>
+        </header>
+
+        <section class="description-section">
+            <h2>📝 DESCRIPTION</h2>
+            <p>Many suppliers offer contact forms or live chat on their websites. Use these options when available as they can provide faster responses than traditional email. Fill out forms with all necessary details or chat directly with supplier representatives.</p>
+        </section>
+
+        <section class="guides-section">
+            <h2>📚 RELATED GUIDES</h2>
+            <div class="guide-links">
+                <a href="#" class="guide-link"><span>📝 How to Fill Supplier Forms Effectively →</span></a>
+                <a href="#" class="guide-link"><span>💬 Live Chat Communication Tips →</span></a>
+            </div>
+        </section>
+
+        <section class="steps-section">
+            <h2>✅ STEPS FOR FORM & CHAT CONTACT</h2>
+            <div class="steps-list">
+
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Check for Chat or Form Options</h3>
+                        <p>Look for live chat icons (usually bottom-right corner) or "Contact Us" / "Get a Quote" forms on the supplier's website.</p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>If Using Live Chat</h3>
+                        <p>Click the chat icon and wait for a representative. Introduce yourself and explain you need a quote.</p>
+                        <div class="note-box">
+                            <p><strong>Provide them with:</strong></p>
+                            <ul>
+                                <li>Item name and specifications</li>
+                                <li>Quantity needed</li>
+                                <li>Delivery address</li>
+                                <li>Any special requirements</li>
+                                <li>Request for quote with delivery cost</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>If Using Contact Form</h3>
+                        <p>Navigate to the "Contact Us" or "Get a Quote" page and fill in the form.</p>
+                        <div class="field-item">
+                            <p class="field-label">Typical form fields:</p>
+                            <ul>
+                                <li><strong>Name:</strong> Your full name</li>
+                                <li><strong>Email:</strong> Your work email</li>
+                                <li><strong>Phone:</strong> Your contact number</li>
+                                <li><strong>Message:</strong> Paste your complete email content including item details, quantity, delivery address, and all requirements</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Submit and Save Confirmation</h3>
+                        <p>After submitting the form or ending the chat, take a screenshot for your records.</p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Follow Up if Needed</h3>
+                        <p>If using chat, ask if they can send the quote via email. If using a form, wait for their response (usually 24-48 hours).</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="tips-section">
+            <h2>💡 TIPS</h2>
+            <div class="tips-list">
+                <div class="tip-item">
+                    <span class="tip-icon">⚡</span>
+                    <p>Live chat often gets faster responses than forms or emails - use it when time is critical</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">📋</span>
+                    <p>For the message field in forms, paste the entire email template you prepared in Step 4</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">📸</span>
+                    <p>Always screenshot chat conversations and form submissions as proof of contact</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">✉️</span>
+                    <p>Request email confirmation - even if you use chat or forms, ask them to send details to your email</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">🤖</span>
+                    <p>Some chats are automated bots - if not getting helpful responses, ask to speak with a human agent</p>
+                </div>
+            </div>
+        </section>
+
+        <nav class="page-navigation">
+            <button class="nav-btn" onclick="window.location.href='rfq-5-email-supplier.html'">← Previous: Email Supplier</button>
+            <button class="nav-btn" onclick="window.location.href='rfq-7-call-supplier.html'">Next: Call Supplier →</button>
+        </nav>
+
+    </main>
+
+</div>
+
+</body>
+</html>

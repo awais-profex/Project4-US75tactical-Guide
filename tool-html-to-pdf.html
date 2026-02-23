@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML to PDF Converter - Procurement Tool</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- html2pdf.js library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+    <!-- MAIN CONTAINER -->
+    <div class="main-container">
+        
+        <!-- SIDEBAR (Will be added later) -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2 style="color: var(--accent); border-bottom: 2px solid var(--accent); padding-bottom: 10px;">PROCUREMENT TOOL</h2>
+                <p style="color: var(--text-secondary); font-size: 0.9rem;">Navigate Your Workflow</p>
+            </div>
+
+            <nav class="sidebar-nav" style="margin-top: 30px;">
+                <!-- HOME -->
+                <a href="index.html" class="nav-item active" style="display: block; padding: 12px; margin-bottom: 5px; background: var(--accent); color: var(--primary-bg); border: 2px solid var(--accent); font-weight: bold;">🏠 HOME</a>
+
+                <!-- NEW RFQ WIZARD -->
+                <div class="nav-section" style="margin-top: 20px;">
+                    <div class="nav-dropdown">
+                        <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">📋 NEW RFQ WIZARD</div>
+                        <div class="nav-submenu" style="margin-left: 15px;">
+                            <a href="rfq-1-pick-project.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">1. Pick Project</a>
+                            <a href="rfq-2-download-files.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">2. Download Files</a>
+                            <a href="rfq-3-generate-html.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">3. Generate HTML Report</a>
+                            <a href="rfq-4-create-email.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">4. Create Email</a>
+                            <a href="rfq-5-email-supplier.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">5. Email Supplier</a>
+                            <a href="rfq-6-supplier-form-chat.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">6. Supplier Form & Chat</a>
+                            <a href="rfq-7-call-supplier.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">7. Call Supplier</a>
+                            <a href="rfq-8-getting-quote.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">8. Getting Quote</a>
+                            <a href="rfq-9-kimi-screenshot.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">9. Kimi Match & Screenshot</a>
+                            <a href="rfq-10-submit.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">10. Submit RFQ</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TOOLS -->
+                <div class="nav-section" style="margin-top: 20px;">
+                    <div class="nav-dropdown">
+                        <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">🛠️ TOOLS</div>
+                        <div class="nav-submenu" style="margin-left: 15px;">
+                            <a href="tool-screenshot.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📸 Screenshot Tool</a>
+                            <a href="tool-html-to-pdf.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📄 HTML to PDF</a>
+                            <a href="tool-templates.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📧 Email Templates</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROMPTS -->
+                <div class="nav-section" style="margin-top: 20px;">
+                    <div class="nav-dropdown">
+                        <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">📝 PROMPTS</div>
+                        <div class="nav-submenu" style="margin-left: 15px;">
+                            <a href="prompt-html-report.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">HTML Report Generation</a>
+                            <a href="prompt-email-templates.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Email Templates</a>
+                            <a href="prompt-supplier-search.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Supplier Search</a>
+                            <a href="prompt-getting-quote.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Getting Quote</a>
+                            <a href="prompt-kimi-analysis.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Kimi Analysis</a>
+                            <a href="prompt-communication.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Communication</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GUIDES -->
+                <div class="nav-section" style="margin-top: 20px;">
+                    <a href="guides.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">📚 GUIDES</a>
+                </div>
+
+                <!-- FEEDBACK -->
+                <div class="nav-section" style="margin-top: 20px;">
+                    <a href="feedback.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">💬 FEEDBACK</a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- CONTENT AREA -->
+        <main class="content-area">
+            
+            <!-- PAGE HEADER -->
+            <header class="page-header">
+                <h1>📄 HTML to PDF Converter</h1>
+                <p class="page-subtitle">Tools Section</p>
+            </header>
+
+            <!-- DESCRIPTION SECTION -->
+            <section class="description-section">
+                <h2>📝 Description</h2>
+                <p>Convert your HTML reports to PDF format quickly and easily. Paste your HTML code, preview it, and download as a professionally formatted PDF document.</p>
+            </section>
+
+            <!-- TOOL SECTION - INPUT -->
+            <section class="tool-section">
+                <h2>Step 1: Paste Your HTML Code</h2>
+                
+                <div class="input-area">
+                    <textarea 
+                        id="htmlInput" 
+                        class="html-input" 
+                        placeholder="Paste your complete HTML code here (including <html>, <head>, <body> tags and all CSS)..."
+                        rows="12"
+                    ></textarea>
+                    
+                    <div class="input-controls">
+                        <button class="btn btn-secondary" onclick="clearInput()">🗑️ Clear</button>
+                        <span class="char-counter" id="charCounter">0 characters</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TOOL SECTION - PREVIEW -->
+            <section class="tool-section">
+                <h2>Step 2: Preview Your HTML</h2>
+                
+                <div class="preview-controls">
+                    <button class="btn btn-primary" onclick="togglePreview()">
+                        <span id="toggleText">🔍 Hide Preview</span>
+                    </button>
+                    <button class="btn btn-primary" onclick="previewInNewTab()">
+                        🪟 Preview in New Tab
+                    </button>
+                </div>
+
+                <div class="preview-container" id="previewContainer">
+                    <iframe 
+    			id="previewFrame" 
+    			class="preview-frame"
+    			title="HTML Preview"
+		    ></iframe>
+                </div>
+            </section>
+
+            <!-- TOOL SECTION - DOWNLOAD -->
+            <section class="tool-section">
+                <h2>Step 3: Download as PDF</h2>
+                
+                <div class="download-section">
+                    <div class="method-box method-primary">
+                        <div class="method-header">
+                            <span class="badge badge-recommended">⭐ Recommended</span>
+                            <h3>Method 1: Automatic Conversion</h3>
+                        </div>
+                        <p>Uses html2pdf.js library to convert your HTML to PDF automatically.</p>
+                        
+                        <div class="filename-input">
+                            <label for="pdfFilename">File Name:</label>
+                            <input 
+                                type="text" 
+                                id="pdfFilename" 
+                                class="input-field" 
+                                value="html-report" 
+                                placeholder="Enter filename"
+                            >
+                            <span>.pdf</span>
+                        </div>
+                        
+                        <button class="btn btn-accent btn-large" onclick="downloadPDF()">
+                            📥 Download as PDF
+                        </button>
+                        
+                        <div class="progress-indicator" id="progressIndicator" style="display: none;">
+                            <p>⏳ Generating PDF... Please wait</p>
+                        </div>
+                    </div>
+
+                    <div class="method-box method-secondary">
+                        <div class="method-header">
+                            <span class="badge badge-fallback">Fallback</span>
+                            <h3>Method 2: External Tools</h3>
+                        </div>
+                        <p>If the automatic conversion doesn't work, you can use these external online converters:</p>
+                        
+                        <div class="external-links">
+                            <a href="#" class="external-link" target="_blank">
+                                📌 HTML to PDF Converter Tool 1 →
+                            </a>
+                            <a href="#" class="external-link" target="_blank">
+                                📌 HTML to PDF Converter Tool 2 →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TIPS SECTION -->
+            <section class="tips-section">
+                <h2>💡 Tips</h2>
+                <div class="tips-list">
+                    <div class="tip-item">
+                        <span class="tip-icon">📝</span>
+                        <p>Make sure your HTML includes all CSS - either inline styles or within &lt;style&gt; tags</p>
+                    </div>
+                    <div class="tip-item">
+                        <span class="tip-icon">👀</span>
+                        <p>Always preview before downloading to check formatting and ensure everything looks correct</p>
+                    </div>
+                    <div class="tip-item">
+                        <span class="tip-icon">📄</span>
+                        <p>The PDF will be generated in A4 Portrait format with proper page breaks for long content</p>
+                    </div>
+                    <div class="tip-item">
+                        <span class="tip-icon">⚠️</span>
+                        <p>Very complex CSS or external resources may not render perfectly - preview first!</p>
+                    </div>
+                    <div class="tip-item">
+    			<span class="tip-icon">🎨</span>
+    			<p>Make sure all CSS is inline or within &lt;style&gt; tags - external CSS files (linked with &lt;link&gt;) won't work in the PDF</p>
+		    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script>
+    // Character counter
+    const htmlInput = document.getElementById('htmlInput');
+    const charCounter = document.getElementById('charCounter');
+    const previewFrame = document.getElementById('previewFrame');
+    const previewContainer = document.getElementById('previewContainer');
+    const toggleText = document.getElementById('toggleText');
+    const progressIndicator = document.getElementById('progressIndicator');
+
+    // Update character counter and auto-preview
+    htmlInput.addEventListener('input', function() {
+        const length = this.value.length;
+        charCounter.textContent = `${length.toLocaleString()} characters`;
+        
+        // Auto-update preview if visible
+        if (previewContainer.style.display !== 'none') {
+            updatePreview();
+        }
+    });
+
+    // Update preview in iframe
+    function updatePreview() {
+        const htmlContent = htmlInput.value;
+        const iframeDoc = previewFrame.contentDocument || previewFrame.contentWindow.document;
+        
+        iframeDoc.open();
+        iframeDoc.write(htmlContent);
+        iframeDoc.close();
+    }
+
+    // Toggle preview visibility
+    function togglePreview() {
+        if (previewContainer.style.display === 'none') {
+            previewContainer.style.display = 'block';
+            toggleText.textContent = '🔍 Hide Preview';
+            updatePreview();
+        } else {
+            previewContainer.style.display = 'none';
+            toggleText.textContent = '🔍 Show Preview';
+        }
+    }
+
+    // Preview in new tab
+    function previewInNewTab() {
+        const htmlContent = htmlInput.value;
+        
+        if (!htmlContent.trim()) {
+            alert('⚠️ Please paste HTML code first!');
+            return;
+        }
+        
+        const newWindow = window.open();
+        newWindow.document.open();
+        newWindow.document.write(htmlContent);
+        newWindow.document.close();
+    }
+
+    // Clear input
+    function clearInput() {
+        if (confirm('Are you sure you want to clear the HTML code?')) {
+            htmlInput.value = '';
+            charCounter.textContent = '0 characters';
+            
+            // Clear preview
+            const iframeDoc = previewFrame.contentDocument || previewFrame.contentWindow.document;
+            iframeDoc.open();
+            iframeDoc.write('');
+            iframeDoc.close();
+        }
+    }
+
+    // Download as PDF
+    function downloadPDF() {
+        const htmlContent = htmlInput.value;
+        
+        if (!htmlContent.trim()) {
+            alert('⚠️ Please paste HTML code first!');
+            return;
+        }
+
+        // Get filename
+        let filename = document.getElementById('pdfFilename').value.trim();
+        if (!filename) {
+            filename = 'html-report';
+        }
+        
+        // Remove .pdf extension if user added it
+        filename = filename.replace(/\.pdf$/i, '');
+
+        // Show progress indicator
+        progressIndicator.style.display = 'block';
+
+        // Parse HTML and inline all styles
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(htmlContent, 'text/html');
+        
+        // Extract all style tags and create one combined style
+        const styleTags = doc.querySelectorAll('style');
+        let combinedStyles = '';
+        styleTags.forEach(style => {
+            combinedStyles += style.textContent + '\n';
+        });
+
+        // Create a wrapper with inline styles
+        const wrapper = document.createElement('div');
+        wrapper.innerHTML = `
+            <style>
+                * {
+                    margin: 0;
+                    padding: 0;
+                    box-sizing: border-box;
+                }
+                body {
+                    width: 100%;
+                    padding: 0;
+                    margin: 0;
+                }
+                ${combinedStyles}
+            </style>
+            ${doc.body.innerHTML}
+        `;
+
+        // PDF options - A4 Portrait, full length
+        const options = {
+            margin: [10, 10, 10, 10],
+            filename: `${filename}.pdf`,
+            image: { 
+                type: 'jpeg', 
+                quality: 0.95 
+            },
+            html2canvas: { 
+                scale: 2,
+                useCORS: true,
+                logging: false,
+                letterRendering: true,
+                allowTaint: true,
+                scrollY: 0,
+                scrollX: 0,
+                windowWidth: 794, // A4 width in pixels at 96 DPI
+                windowHeight: document.body.scrollHeight
+            },
+            jsPDF: { 
+                unit: 'mm', 
+                format: 'a4', 
+                orientation: 'portrait',
+                compress: true
+            },
+            pagebreak: { 
+                mode: ['avoid-all', 'css', 'legacy'],
+                before: '.page-break-before',
+                after: '.page-break-after',
+                avoid: ['tr', 'img']
+            }
+        };
+
+        // Generate PDF using the wrapper content
+        html2pdf()
+            .set(options)
+            .from(wrapper)
+            .save()
+            .then(() => {
+                progressIndicator.style.display = 'none';
+                alert('✅ PDF downloaded successfully!');
+            })
+            .catch((error) => {
+                console.error('PDF generation failed:', error);
+                progressIndicator.style.display = 'none';
+                alert('❌ PDF generation failed. Please try:\n\n1. Make sure all CSS is inline or in <style> tags\n2. Remove external CSS links\n3. Try the external tools in Method 2');
+            });
+    }
+
+    // Initialize preview on page load
+    window.addEventListener('load', function() {
+        updatePreview();
+    });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step 4: Create Email - Procurement Tool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="main-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h2 style="color: var(--accent); border-bottom: 2px solid var(--accent); padding-bottom: 10px;">PROCUREMENT TOOL</h2>
+            <p style="color: var(--text-secondary); font-size: 0.9rem;">Navigate Your Workflow</p>
+        </div>
+
+        <nav class="sidebar-nav" style="margin-top: 30px;">
+
+            <a href="index.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">🏠 HOME</a>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <div class="nav-dropdown">
+                    <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">📋 NEW RFQ WIZARD</div>
+                    <div class="nav-submenu" style="margin-left: 15px;">
+                        <a href="rfq-1-pick-project.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">1. Pick Project</a>
+                        <a href="rfq-2-download-files.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">2. Download Files</a>
+                        <a href="rfq-3-generate-html.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">3. Generate HTML Report</a>
+                        <a href="rfq-4-create-email.html" style="display: block; padding: 8px; background: var(--accent); color: var(--primary-bg); border-left: 2px solid var(--accent); margin-bottom: 3px; font-weight: bold;">4. Create Email</a>
+                        <a href="rfq-5-email-supplier.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">5. Email Supplier</a>
+                        <a href="rfq-6-supplier-form-chat.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">6. Supplier Form & Chat</a>
+                        <a href="rfq-7-call-supplier.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">7. Call Supplier</a>
+                        <a href="rfq-8-getting-quote.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">8. Getting Quote</a>
+                        <a href="rfq-9-kimi-screenshot.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">9. Kimi Match & Screenshot</a>
+                        <a href="rfq-10-submit.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">10. Submit RFQ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <div class="nav-dropdown">
+                    <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">🛠️ TOOLS</div>
+                    <div class="nav-submenu" style="margin-left: 15px;">
+                        <a href="tool-screenshot.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📸 Screenshot Tool</a>
+                        <a href="tool-html-to-pdf.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📄 HTML to PDF</a>
+                        <a href="tool-templates.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📧 Email Templates</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <div class="nav-dropdown">
+                    <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">📝 PROMPTS</div>
+                    <div class="nav-submenu" style="margin-left: 15px;">
+                        <a href="prompt-html-report.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">HTML Report Generation</a>
+                        <a href="prompt-email-templates.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Email Templates</a>
+                        <a href="prompt-supplier-search.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Supplier Search</a>
+                        <a href="prompt-getting-quote.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Getting Quote</a>
+                        <a href="prompt-kimi-analysis.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Kimi Analysis</a>
+                        <a href="prompt-communication.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Communication</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <a href="guides.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">📚 GUIDES</a>
+            </div>
+
+            <div class="nav-section" style="margin-top: 20px;">
+                <a href="feedback.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">💬 FEEDBACK</a>
+            </div>
+
+        </nav>
+    </aside>
+    <!-- END SIDEBAR -->
+
+
+    <!-- CONTENT AREA -->
+    <main class="content-area">
+
+        <!-- PAGE HEADER -->
+        <header class="page-header">
+            <h1>📧 Step 4: Create Email</h1>
+            <p class="page-subtitle">New RFQ Wizard • Step 4 of 10</p>
+        </header>
+
+        <!-- DESCRIPTION -->
+        <section class="description-section">
+            <h2>📝 DESCRIPTION</h2>
+            <p>Before contacting suppliers, you need to prepare an email with the project details. Review the HTML report you generated and extract key information to create a professional supplier inquiry email.</p>
+        </section>
+
+        <!-- GUIDES -->
+        <section class="guides-section">
+            <h2>📚 RELATED GUIDES</h2>
+            <div class="guide-links">
+                <a href="#" class="guide-link"><span>📍 How to Find Delivery Address →</span></a>
+                <a href="tool-templates.html" class="guide-link"><span>📧 Email Templates Library →</span></a>
+            </div>
+        </section>
+
+        <!-- STEPS - Things to Remember -->
+        <section class="steps-section">
+            <h2>✅ THINGS TO REMEMBER FROM THE REPORT</h2>
+            <div class="steps-list">
+
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Item Details</h3>
+                        <p>Note the <strong>brand name</strong> and <strong>part number</strong> (if given) of the item(s) needed.</p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Quantity</h3>
+                        <p>Record the <strong>exact quantity</strong> required.</p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Unit</h3>
+                        <p>Identify the unit of measurement <strong>(each, pair, box, etc.)</strong></p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Brand Requirement</h3>
+                        <p>Check if the project requires the <strong>specific brand name only</strong> OR if <strong>equivalent brands are acceptable.</strong></p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Delivery Address</h3>
+                        <p>Find the delivery address in the report.</p>
+                        <div class="warning-box">
+                            <p>⚠️ If not mentioned in the report, <a href="#">check our guide to find delivery address →</a></p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ABOUT EMAIL CREATION -->
+        <section class="description-section">
+            <h2>📝 ABOUT EMAIL CREATION</h2>
+
+            <div class="warning-box">
+                <p>⚠️ <strong>Important Note:</strong> You'll find an email template in the generated HTML report, but it's <strong>NOT recommended</strong> to use it directly because:</p>
+                <ul style="margin-top: 10px; margin-left: 20px; color: var(--text-secondary);">
+                    <li>If the project files don't include the delivery address, the generated email won't have it either</li>
+                    <li>The auto-generated email may have formatting or information gaps</li>
+                </ul>
+            </div>
+
+            <div class="success-box" style="margin-top: 15px;">
+                <p>✅ <strong>Recommended Approach:</strong> Use our proven email templates instead. They're professionally structured and ensure all critical information is included.</p>
+            </div>
+
+            <div class="guide-links" style="margin-top: 15px;">
+                <a href="tool-templates.html" class="guide-link"><span>📧 View Email Templates Library →</span></a>
+            </div>
+
+            <p style="margin-top: 15px;">You'll find different email patterns for various supplier scenarios.</p>
+        </section>
+
+        <!-- TIPS -->
+        <section class="tips-section">
+            <h2>💡 TIPS</h2>
+            <div class="tips-list">
+                <div class="tip-item">
+                    <span class="tip-icon">✍️</span>
+                    <p>Double-check all details from the report before creating your email - accuracy is critical</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">📋</span>
+                    <p>Keep a copy of the information you extract for quick reference when contacting multiple suppliers</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">🎯</span>
+                    <p>If "or equivalent" is acceptable, mention it in your email to get more supplier options</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">📍</span>
+                    <p>Always verify the delivery address - missing or incorrect addresses cause major delays</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- NAVIGATION -->
+        <nav class="page-navigation">
+            <button class="nav-btn" onclick="window.location.href='rfq-3-generate-html.html'">← Previous: Generate HTML Report</button>
+            <button class="nav-btn" onclick="window.location.href='rfq-5-email-supplier.html'">Next: Email Supplier →</button>
+        </nav>
+
+    </main>
+    <!-- END CONTENT AREA -->
+
+</div>
+
+</body>
+</html>

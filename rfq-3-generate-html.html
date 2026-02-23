@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step 3: Generate HTML Report - Procurement Tool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="main-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h2 style="color: var(--accent); border-bottom: 2px solid var(--accent); padding-bottom: 10px;">PROCUREMENT TOOL</h2>
+            <p style="color: var(--text-secondary); font-size: 0.9rem;">Navigate Your Workflow</p>
+        </div>
+
+        <nav class="sidebar-nav" style="margin-top: 30px;">
+
+            <a href="index.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">🏠 HOME</a>
+
+            <!-- NEW RFQ WIZARD -->
+            <div class="nav-section" style="margin-top: 20px;">
+                <div class="nav-dropdown">
+                    <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">📋 NEW RFQ WIZARD</div>
+                    <div class="nav-submenu" style="margin-left: 15px;">
+                        <a href="rfq-1-pick-project.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">1. Pick Project</a>
+                        <a href="rfq-2-download-files.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">2. Download Files</a>
+                        <a href="rfq-3-generate-html.html" style="display: block; padding: 8px; background: var(--accent); color: var(--primary-bg); border-left: 2px solid var(--accent); margin-bottom: 3px; font-weight: bold;">3. Generate HTML Report</a>
+                        <a href="rfq-4-create-email.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">4. Create Email</a>
+                        <a href="rfq-5-email-supplier.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">5. Email Supplier</a>
+                        <a href="rfq-6-supplier-form-chat.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">6. Supplier Form & Chat</a>
+                        <a href="rfq-7-call-supplier.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">7. Call Supplier</a>
+                        <a href="rfq-8-getting-quote.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">8. Getting Quote</a>
+                        <a href="rfq-9-kimi-screenshot.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">9. Kimi Match & Screenshot</a>
+                        <a href="rfq-10-submit.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">10. Submit RFQ</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOOLS -->
+            <div class="nav-section" style="margin-top: 20px;">
+                <div class="nav-dropdown">
+                    <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">🛠️ TOOLS</div>
+                    <div class="nav-submenu" style="margin-left: 15px;">
+                        <a href="tool-screenshot.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📸 Screenshot Tool</a>
+                        <a href="tool-html-to-pdf.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📄 HTML to PDF</a>
+                        <a href="tool-templates.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">📧 Email Templates</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROMPTS -->
+            <div class="nav-section" style="margin-top: 20px;">
+                <div class="nav-dropdown">
+                    <div style="color: var(--accent); font-weight: bold; padding: 10px; border: 2px solid var(--border-secondary); margin-bottom: 5px;">📝 PROMPTS</div>
+                    <div class="nav-submenu" style="margin-left: 15px;">
+                        <a href="prompt-html-report.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">HTML Report Generation</a>
+                        <a href="prompt-email-templates.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Email Templates</a>
+                        <a href="prompt-supplier-search.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Supplier Search</a>
+                        <a href="prompt-getting-quote.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Getting Quote</a>
+                        <a href="prompt-kimi-analysis.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Kimi Analysis</a>
+                        <a href="prompt-communication.html" style="display: block; padding: 8px; color: var(--text-secondary); border-left: 2px solid var(--border-secondary); margin-bottom: 3px;">Communication</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GUIDES -->
+            <div class="nav-section" style="margin-top: 20px;">
+                <a href="guides.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">📚 GUIDES</a>
+            </div>
+
+            <!-- FEEDBACK -->
+            <div class="nav-section" style="margin-top: 20px;">
+                <a href="feedback.html" class="nav-item" style="display: block; padding: 12px; margin-bottom: 5px; border: 2px solid var(--border-secondary); color: var(--text-primary); font-weight: bold;">💬 FEEDBACK</a>
+            </div>
+
+        </nav>
+    </aside>
+    <!-- END SIDEBAR -->
+
+
+    <!-- CONTENT AREA -->
+    <main class="content-area">
+
+        <!-- PAGE HEADER -->
+        <header class="page-header">
+            <h1>📄 Step 3: Generate HTML Report</h1>
+            <p class="page-subtitle">New RFQ Wizard • Step 3 of 10</p>
+        </header>
+
+        <!-- DESCRIPTION -->
+        <section class="description-section">
+            <h2>📝 DESCRIPTION</h2>
+            <p>Use Kimi AI to generate a formatted HTML report from the project files. You'll upload the extracted files to Kimi and use our prompt to get the HTML code, which you can then convert to PDF.</p>
+        </section>
+
+        <!-- GUIDES -->
+        <section class="guides-section">
+            <h2>📚 RELATED GUIDES</h2>
+            <div class="guide-links">
+                <a href="#" class="guide-link"><span>🔑 Contact us for Kimi Pro access →</span></a>
+            </div>
+        </section>
+
+        <!-- STEPS -->
+        <section class="steps-section">
+            <h2>✅ STEPS TO GENERATE HTML REPORT</h2>
+            <div class="steps-list">
+
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Go to Kimi</h3>
+                        <p>Navigate to <a href="https://kimi.ai" target="_blank">Kimi.ai →</a></p>
+                        <div class="note-box">
+                            <p>ℹ️ <strong>Kimi Pro version is required.</strong> <a href="#">Contact us if you don't have access →</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Upload Files</h3>
+                        <p>Upload the extracted files you downloaded in Step 2.</p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Use Prompt for HTML Report</h3>
+                        <p>Copy and use the following prompt in Kimi after uploading your files:</p>
+                        <div class="prompt-box">
+                            <div class="prompt-label">PROMPT 1: HTML REPORT GENERATION</div>
+                            <div class="prompt-preview">
+                                <span>Create a comprehensive HTML report analyzing... </span>
+                                <button class="btn" onclick="toggleExpand('htmlReportPrompt', this)">Expand ▼</button>
+                            </div>
+                            <div class="prompt-text" id="htmlReportPrompt" style="display: none;">
+[YOUR FULL HTML REPORT GENERATION PROMPT GOES HERE]
+
+Replace this placeholder with your actual prompt text.
+                            </div>
+                            <button class="copy-btn" onclick="copyText('htmlReportPrompt', this)">📋 Copy Prompt</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Get HTML Code</h3>
+                        <p>Kimi will generate HTML code. Copy the <strong>entire HTML code</strong> from Kimi's response.</p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Review the Code</h3>
+                        <p>Review the HTML code to ensure it contains all necessary information before converting.</p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-number">6</div>
+                    <div class="step-content">
+                        <h3>Convert to PDF</h3>
+                        <p>Convert the HTML to PDF using one of these options:</p>
+                        <ul>
+                            <li><a href="tool-html-to-pdf.html">📄 Our HTML to PDF Tool → (Built-in converter)</a></li>
+                            <li><a href="#">🌐 Online HTML Viewer → (External option)</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TIPS -->
+        <section class="tips-section">
+            <h2>💡 TIPS</h2>
+            <div class="tips-list">
+                <div class="tip-item">
+                    <span class="tip-icon">✅</span>
+                    <p>Always review the generated HTML before converting to PDF to catch any formatting issues</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">💾</span>
+                    <p>Save the HTML code as a backup file before converting to PDF</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">🔄</span>
+                    <p>If the report doesn't look right, try regenerating with Kimi or adjusting the prompt</p>
+                </div>
+                <div class="tip-item">
+                    <span class="tip-icon">📱</span>
+                    <p>Use our built-in <a href="tool-html-to-pdf.html">HTML to PDF Tool</a> for the best results and consistency</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- NAVIGATION -->
+        <nav class="page-navigation">
+            <button class="nav-btn" onclick="window.location.href='rfq-2-download-files.html'">← Previous: Download Files</button>
+            <button class="nav-btn" onclick="window.location.href='rfq-4-create-email.html'">Next: Create Email →</button>
+        </nav>
+
+    </main>
+    <!-- END CONTENT AREA -->
+
+</div>
+
+<script>
+    function copyText(elementId, btn) {
+        const text = document.getElementById(elementId).textContent.trim();
+        navigator.clipboard.writeText(text).then(() => {
+            const original = btn.textContent;
+            btn.textContent = '✓ Copied!';
+            btn.style.background = 'var(--success)';
+            setTimeout(() => {
+                btn.textContent = original;
+                btn.style.background = '';
+            }, 2000);
+        });
+    }
+
+    function toggleExpand(elementId, btn) {
+        const el = document.getElementById(elementId);
+        if (el.style.display === 'none') {
+            el.style.display = 'block';
+            btn.textContent = 'Collapse ▲';
+        } else {
+            el.style.display = 'none';
+            btn.textContent = 'Expand ▼';
+        }
+    }
+</script>
+
+</body>
+</html>
